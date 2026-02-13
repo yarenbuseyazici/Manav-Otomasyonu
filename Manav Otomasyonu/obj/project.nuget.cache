@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "XibUHR0D2nY=",
+  "success": true,
+  "projectFilePath": "D:\\C# kursu\\Manav Otomasyonu\\Manav Otomasyonu.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\TiTaN-PC\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\8.0.20\\microsoft.dotnet.ilcompiler.8.0.20.nupkg.sha512",
+    "C:\\Users\\TiTaN-PC\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.20\\microsoft.net.illink.tasks.8.0.20.nupkg.sha512",
+    "C:\\Users\\TiTaN-PC\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\8.0.20\\runtime.win-x64.microsoft.dotnet.ilcompiler.8.0.20.nupkg.sha512"
+  ],
+  "logs": []
+}

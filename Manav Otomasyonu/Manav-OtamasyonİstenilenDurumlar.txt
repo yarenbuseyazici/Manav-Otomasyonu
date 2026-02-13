@@ -1,0 +1,36 @@
+﻿ -----------------------------------------ALGORİTMA-------------------------------------------
+1️-Program Başlangıcı
+-----------------------------------------------------------------------------
+1.“HALE HOŞGELDİNİZ” mesajını göster.
+2.Toptancının meyveListesi ve sebzeListesi dolu olarak tanımla.
+3.Manav için manavMeyveler ve manavSebzeler boş listeler oluşturulur.
+4.Müşteri için musteriAlisverisListesi boş liste oluşturulur.
+-----------------------------------------------------------------------------
+2️-Manavın Toptancıdan Alım Süreci
+-----------------------------------------------------------------------------
+1-Ekrana “Meyve için M, Sebze için S’ye basınız” mesajı yaz.
+2-Kullanıcıdan (manavdan) seçim al+
+3-Eğer M → toptancının meyve listesini göster.
+4-Eğer S → toptancının sebze listesini göster.
+5-Manavdan almak istediği ürün adını iste.
+6-Kaç kilo almak istediğini iste.
+7-Seçilen ürünü ve kilosunu manavın ilgili listesine ekle.
+8-“Başka arzunuz var mı? (E/H)” diye sor.
+9-E → tekrar 5. adıma dön.
+10-H → müşteri aşamasına geç.
+-----------------------------------------------------------------------------
+3️-Müşteri Alışveriş Süreci
+-----------------------------------------------------------------------------
+1.“MANAVA HOŞGELDİNİZ” mesajını göster.
+2.“Meyve için M, Sebze için S’ye basınız” mesajı yaz.
+3.Müşteriden seçim al.
+4.M → manavın meyve listesini göster.
+5.S → manavın sebze listesini göster.
+6.Müşteriden almak istediği ürün adını iste.
+7.Kaç kilo almak istediğini iste.
+8.Manavın stokta o kadar ürün olup olmadığını kontrol et.
+9.Varsa → müşterinin listesine ekle, manavın stoktan düş.
+10.Yoksa → “Yeterli stok yok.” mesajı yaz.
+11.“Başka arzunuz var mı? (E/H)” diye sor.
+12.E → tekrar 11. adıma dön.
+13.H → müşterinin alışveriş listesini ekrana yazdır.
